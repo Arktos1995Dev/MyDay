@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "daily-planner",
+  "name": "myday",
   "main": "./worker.js",
   "assets": {
     "directory": "./public",
