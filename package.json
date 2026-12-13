@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "start": "node server.mjs",
-    "pages:dev": "wrangler pages dev ./public",
-    "pages:deploy": "wrangler pages deploy ./public",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
     "d1:create": "wrangler d1 create daily-planner",
     "d1:migrate:local": "wrangler d1 migrations apply daily-planner --local",
     "d1:migrate:remote": "wrangler d1 migrations apply daily-planner --remote"
