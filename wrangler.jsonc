@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "daily-planner",
+  "name": "MyDay",
   "main": "./worker.js",
   "assets": {
     "directory": "./public",
@@ -10,7 +10,7 @@
   "compatibility_date": "2026-12-13",
   "d1_databases": [
     {
-      "binding": "DB",
+      "binding": "DPDB",
       "database_name": "daily-planner",
       "database_id": "61aebf45-460d-459b-a18c-43f7702045af",
       "migrations_dir": "migrations"
